@@ -1,0 +1,5 @@
+{
+  "name": "Tang Poetry Mood Visualizer",
+  "description": "An aesthetic tool that analyzes the sentiment of Tang poetry and generates abstract mood color visualizations using AI.",
+  "requestFramePermissions": []
+}
